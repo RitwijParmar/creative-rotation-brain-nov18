@@ -97,6 +97,7 @@ def holdout():
     cumulative = defaultdict(float)
     pred = defaultdict(float)
     actual = defaultdict(float)
+    creative_revenue = defaultdict(lambda: {"predicted": 0., "actual": 0.})
     for r in sorted(rows, key=lambda x: (x["day"], x["creative_id"])):
         p = config["creatives"][r["creative_id"]]
         spend = min(r["budget"], p["capacity"]) if r["budget"] >= 1 else 0
@@ -107,8 +108,12 @@ def holdout():
             pred[field] += value
             actual[field] += r[field]
         cumulative[r["creative_id"]] += imps
+        creative_revenue[r["creative_id"]]["predicted"] += purchases * p["aov"]
+        creative_revenue[r["creative_id"]]["actual"] += r["revenue"]
     return {"description": "Retrospective fit<=45, forecast46–60 under actual budgets; not causal replay or independent world validation.",
-            "metrics": {k: {"predicted": pred[k], "actual": actual[k], "relative_error": pred[k] / actual[k] - 1} for k in pred}}
+            "metrics": {k: {"predicted": pred[k], "actual": actual[k], "relative_error": pred[k] / actual[k] - 1} for k in pred},
+            "creative_revenue_wape": sum(abs(v["predicted"] - v["actual"]) for v in creative_revenue.values()) / actual["revenue"],
+            "creative_revenue": dict(creative_revenue)}
 
 
 if __name__ == "__main__":
