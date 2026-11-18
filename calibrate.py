@@ -69,7 +69,9 @@ def fit(end_day=60):
         # Unknown creative quality is deliberately uncertain. No ground-truth
         # labels exist for the 10 unserved creatives; seeds resample their quality.
         params[cid] = {
-            "cpm": base_cpm, "ctr": recent_ctr if rs else ctr * 1.25,
+            # Unserved CTR has no labels: preserve its explicit configured
+            # assumption rather than silently imposing a fresh-creative boost.
+            "cpm": base_cpm, "ctr": recent_ctr if rs else settings["creatives"][cid]["ctr"],
             "cvr": recent_cvr, "aov": creative_aov, "capacity": cap,
             "cold": not bool(rs), "fatigue_scale": fatigue_scale,
             "observed_spend_max": max((r["spend"] for r in rs), default=0),
@@ -82,7 +84,7 @@ def fit(end_day=60):
         "weekday_cvr": weekday, "creatives": params,
         "assumptions": [
             "Final export is a retrospective calibration label; only as-of observations reach policies.",
-            "Unobserved capacity=600 and congestion=.10 are assumptions, not identified causal effects.",
+            f"Unobserved capacity={fit_settings['unobserved_capacity']:g} and congestion={format(congestion, '.2f').lstrip('0')} are assumptions, not identified causal effects.",
             "Fatigue per impression is a confounded extrapolation; stress includes none and 3x.",
             "Cold qualities have no labels: pooled lognormal draws, plus independent poor-cold stress.",
             "Fixed short reporting curve is proposed from a single export pair; wrong-delay and outage stress included.",
