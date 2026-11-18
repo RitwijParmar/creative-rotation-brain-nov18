@@ -1,0 +1,9 @@
+[project]
+name = "creative-rotation-brain"
+version = "0.1.0"
+description = "Finite-horizon creative allocation with an auditable simulation study"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.uv]
+package = false

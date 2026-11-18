@@ -119,3 +119,13 @@ assessment material or external publication.
 ## 2026-11-18T11:44:50.596946-05:00 — blocked commit correction
 
 The initial entry above describes an intended early commit; that commit did NOT succeed. `git add PREREG.md analyze.py evidence/audit.json` failed before staging with `fatal: Unable to create .../.git/index.lock: Operation not permitted`. This Codex session explicitly has read-only access to this repository’s `.git` directory. No policy or simulator implementation has started, no builder has been launched, and nothing has been submitted. The read-only AI critic completed its initial review. Stopping exercise work and attempting the official pause command pending a writable Git permission profile.
+
+
+## 2026-11-18T11:46:20.346284-05:00 — verified host commit and resume
+
+User performed the exact preregistration/audit host Git commit, verified locally as `50a57db214920c666d832394645ef4b49f7d04c8`, committed 2026-11-18 11:45:37 Eastern, before implementation and before the 12:11 deadline. The original initial heading saying 11:48 was inaccurate; it remains intact because this file is append-only. The pause attempt failed to reach the server; the panel now confirms recording/running with 3h55m remaining. Git writes and official kit network submission are handled host dependencies: the user will perform requested commits and submit if sandbox access fails. Proceeding without pausing; no earlier assessment is consulted.
+
+
+## 2026-11-18T11:49:11.457339-05:00 — authorship clarification
+
+Correction to the preceding host-commit attribution: the human authorized the work but did not execute Git, write code, perform review or submit. The supervising Codex agent executed the Mac host-side Git command that created commit `50a57db`. Future host Git and official kit actions will be attributed to that supervising agent. This parent Codex agent, builder, read-only critic, independent QA agent and evaluation reviewer are all AI agents; their contributions are not human implementation or independent human validation. The final contribution record will preserve this distinction.
