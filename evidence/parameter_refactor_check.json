@@ -25,6 +25,15 @@
     1,
     1001
   ],
+  "stress_comparison": "All seven non-timing seed-total fields exactly equal across ten complete worlds, before/after refactor; no seed omitted.",
+  "stress_final_source_sha256": {
+    "baselines.py": "e154258c992d8cb96b5e8f351cfa4c5930bf8e4f82a4fe7b6d6ea74ffd8e0997",
+    "evaluate.py": "42abd128ad67027b11ed91dc91348f038edceb937dc5f7c6ff2df39d430cd491",
+    "policy.py": "ad7cfee51d82f49685a35b56e0d2a782261720fdf349547ee1b2c8a47ebe9fc6",
+    "sim_config.json": "ec78ba2108f582c722af7e9cbfd3243dfcc3d8a906cf1949056ffe78881d38fd",
+    "simulation.py": "2e714e8cac2156246e8f86df6cc740b8ea06ea5ff20ed4e0569e90585d2c6c8e"
+  },
+  "stress_seed_policy_totals_compared": 3000,
   "worlds": [
     "calibrated",
     "no_delay",

@@ -47,3 +47,10 @@ Call `set_overrides()` to clear them. `explain()` returns detached per-creative
 scores, dollars, reasons, capacity estimates and rejected-row diagnostics.
 This is a programmatic buyer interface, not a dashboard or production control
 plane. Metadata and competitor text have no influence on allocations.
+
+To hold uniform allocation under buyer control, set every known creative's fixed
+share to `1 / len(creatives)` using `set_overrides(fixed_shares=...)`. Call
+`set_overrides()` to release those instructions. The exploratory steep-curvature
+loss means this candidate should run in shadow mode until spend-response is
+identified, rather than control real budget unattended. The evaluation policy
+defaults remain unchanged after that failure.
