@@ -1,0 +1,30 @@
+{
+  "description": "Retrospective fit<=45, forecast46\u201360 under actual budgets; not causal replay or independent world validation.",
+  "metrics": {
+    "clicks": {
+      "actual": 33885.0,
+      "predicted": 34108.32691051173,
+      "relative_error": 0.006590730721904414
+    },
+    "impressions": {
+      "actual": 2278580.0,
+      "predicted": 2380516.7075132225,
+      "relative_error": 0.044736944725760175
+    },
+    "purchases": {
+      "actual": 750.0,
+      "predicted": 763.1651271045995,
+      "relative_error": 0.01755350280613266
+    },
+    "revenue": {
+      "actual": 40862.219999999994,
+      "predicted": 43878.10723225536,
+      "relative_error": 0.07380625018061582
+    },
+    "spend": {
+      "actual": 28998.29,
+      "predicted": 29172.317499999994,
+      "relative_error": 0.006001302145747012
+    }
+  }
+}
