@@ -24,8 +24,8 @@ Anchored sensitivity, seeds 1001–1030. Historical expected delivery at each re
 |---|---:|---:|
 | 0.0 | $41,668 [34,205, 50,073] | $10,196 [8,523, 11,839] |
 | 0.1 | $24,918 [19,086, 31,469] | $10,580 [9,307, 11,973] |
-| 0.4 | $-2,045 [-5,956, 2,472] | $7,293 [6,330, 8,280] |
-| 0.8 | $-18,227 [-21,003, -15,138] | $2,603 [1,402, 3,743] |
+| 0.4 | −$2,045 [-5,956, 2,472] | $7,293 [6,330, 8,280] |
+| 0.8 | −$18,227 [-21,003, -15,138] | $2,603 [1,402, 3,743] |
 
 **At .80, 29/30 seeds lose to uniform; the mean loss is $18,227.** At .40, 21/30 lose and the interval includes zero. Beating B2 does not make concentration safe. Retain buyer control and run the candidate in shadow mode until randomized spend-step experiments establish saturation. The policy is unchanged, and no unfavorable seeds are dropped. All four curvature settings completed without run failures.
 
@@ -39,7 +39,7 @@ Anchored sensitivity, seeds 1001–1030. Historical expected delivery at each re
 | outage | $24,420 [18,671, 31,049] | $10,925 [9,594, 12,254] |
 | poor_cold | $11,700 [9,992, 13,555] | $7,868 [6,751, 9,081] |
 | rank_switch | $6,687 [3,133, 10,898] | $24 [-1,368, 1,512] |
-| rapid_fatigue | $3,638 [963, 6,715] | $-287 [-1,168, 607] |
+| rapid_fatigue | $3,638 [963, 6,715] | −$287 [-1,168, 607] |
 | real_collapse | $20,532 [14,596, 27,053] | $3,996 [2,329, 5,764] |
 | slow_reporting | $23,808 [18,269, 30,339] | $12,739 [11,672, 13,831] |
 | tight_capacity | $17,016 [11,374, 23,365] | $11,407 [9,812, 12,928] |
@@ -52,13 +52,13 @@ Differences below are ablation minus the shipped policy. They are not additive c
 
 | Removed/replaced component | Revenue difference, 95% interval |
 |---|---:|
-| mature_only | $-2,451 [-3,076, -1,822] |
-| no_capacity | $-5,091 [-5,573, -4,658] |
-| no_exploration | $-4,364 [-5,483, -3,432] |
-| no_maturity | $-453 [-981, 47] |
-| no_recency | $-3,144 [-3,780, -2,483] |
+| mature_only | −$2,451 [-3,076, -1,822] |
+| no_capacity | −$5,091 [-5,573, -4,658] |
+| no_exploration | −$4,364 [-5,483, -3,432] |
+| no_maturity | −$453 [-981, 47] |
+| no_recency | −$3,144 [-3,780, -2,483] |
 
-The incremental maturity-correction interval crosses zero; its advantage is unestablished. It also fails two stress comparisons: disabling maturity adds $626 [95,1,155] in poor-cold and $1,050 [134,2,002] under rapid fatigue. The curve is a fragile assumption, not a validated improvement. Defaults remain frozen rather than selected again on these final outcomes. The other headline ablations favor retaining recency, early exploration and delivery limits conditionally on this model. The no-exploration variant retains the small telemetry floor; mature-only retains recent delivery signals.
+The incremental maturity-correction interval crosses zero; its advantage is unestablished. It also fails two stress comparisons: disabling maturity adds $626 [$95, $1,155] in poor-cold and $1,050 [$134, $2,002] under rapid fatigue. The curve is a fragile assumption, not a validated improvement. Defaults remain frozen rather than selected again on these final outcomes. The other headline ablations favor retaining recency, early exploration and delivery limits conditionally on this model. The no-exploration variant retains the small telemetry floor; mature-only retains recent delivery signals.
 
 ## Reproduce from the repository root
 
