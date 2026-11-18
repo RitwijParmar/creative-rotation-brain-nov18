@@ -1,0 +1,66 @@
+{
+  "final_evidence": {
+    "curvature_seeds_per_setting": 30,
+    "curvature_settings": 4,
+    "headline_seeds": 100,
+    "runtime_and_curvature_input_hashes_current": true,
+    "stress_seeds_per_world": 30,
+    "stress_worlds": 10
+  },
+  "final_source_and_input_sha256": {
+    "analyze.py": "e38ab45e50907ed71047df611b7f6f2a2e449533b639802f81add4584b6dc202",
+    "baselines.py": "e154258c992d8cb96b5e8f351cfa4c5930bf8e4f82a4fe7b6d6ea74ffd8e0997",
+    "calibrate.py": "94c0383c5977a42d9eba702878b490b8af04c009a16e5993773ebbbb639d384f",
+    "checks/cold_priors.py": "77e00a39819ab965b476cf536e308f46224b19945dcac0aa00977c3652ad5fd9",
+    "checks/competitor_placebo.py": "57c415fe9adc687f27720683ae8a16d354cdb648abb2deb81ee4f1c29eb73430",
+    "checks/curvature.py": "41afb9be6f9f86249c10859f4a97ff4bee3ad87493336bc1caffe7c8c5ba0517",
+    "data/competitor_launches.csv": "13d5826d11d0d355055860bd555a089b9bcc49df3f68926af53f1146c4fd2634",
+    "data/creatives.csv": "30f2ea04ecda7d1635f5c2e05b2de506b242f8d5721fe014a26e8641e719a59f",
+    "data/daily_final.csv": "280002678cfe05103776727b0f98355405db08f9f30bba547b2a6b7952ea6f34",
+    "data/daily_reported.csv": "51434ae7c80ac61bddd089baf340eccea299a2cb52a091f934e192732e5b018f",
+    "evaluate.py": "42abd128ad67027b11ed91dc91348f038edceb937dc5f7c6ff2df39d430cd491",
+    "policy.py": "ad7cfee51d82f49685a35b56e0d2a782261720fdf349547ee1b2c8a47ebe9fc6",
+    "pyproject.toml": "d2d5dc2bac3dbfac1f533f985e4c714eac346303cf1aa29047aa4b9debb8478d",
+    "simulation.py": "2e714e8cac2156246e8f86df6cc740b8ea06ea5ff20ed4e0569e90585d2c6c8e",
+    "test_protocol_external.py": "0bf122a3b9a7bd86056d6cf54b6d216189be4bbbfaeb215655c44ea66efd917a",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/test_evaluation.py": "dc85b85a9662b69bd93a987aebda2765cd18e3de02f5dd63d7ec8230def43fbe",
+    "tests/test_policy.py": "b77afa69d8643a6968b398b86082c0785fd96d89dff82b7222040016b3a72b9a",
+    "uv.lock": "28acfe7d4e53c0793b9277966e8c4453ed461045a3770ccc5f33fb84ae414eba"
+  },
+  "headline_reproduction": {
+    "command": "UV_CACHE_DIR=/private/tmp/hellyeah-nov18-uv-cache uv run --offline python evaluate.py --ablations --output /private/tmp/hellyeah-final-reproduction.json",
+    "exact_non_timing_sample_match": true,
+    "runtime_source_hashes_exact_match": true,
+    "seed_policy_samples_compared": 1000
+  },
+  "independent_clean_source": {
+    "actor": "Supervising Codex agent, relayed in recorded user message",
+    "git_archive": "6480081",
+    "reported_result": "Fresh local offline uv environment: 30 tests pass and full 100-seed/10-variant headline economic samples match exactly. Parent did not run this separate archive check."
+  },
+  "known_decision": "Do not enable unattended allocation; retain buyer control/shadow mode until spend-response saturation is identified. No retuning after exploratory curvature failure.",
+  "parent_test_results": {
+    "Python 3.11.15": {
+      "errors": 0,
+      "failures": 0,
+      "record": "Parent recorded full root-discovery rerun; no test files changed afterward.",
+      "tests_run": 30
+    },
+    "Python 3.14.5": {
+      "errors": 0,
+      "failures": 0,
+      "record": "Parent recorded full root-discovery rerun; no test files changed afterward.",
+      "tests_run": 30
+    }
+  },
+  "readme_words": 348,
+  "submission": "Implementation coordinator has not submitted. Official host submission and receipt verification belong to the supervising Codex agent.",
+  "test_discovery_command": "uv run python -m unittest discover -v",
+  "timing": {
+    "decision_limit_seconds": 10,
+    "full_run_limit_seconds": 600,
+    "policy_max_decision_seconds": 0.036640208010794595,
+    "policy_max_full_run_seconds": 0.7202507920155767
+  }
+}
