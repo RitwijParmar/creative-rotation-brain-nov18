@@ -1,5 +1,9 @@
 # Creative Rotation Brain
 
+### Running this private checkout
+
+Run `python3 -m unittest tests.test_policy test_protocol_external` for the standalone policy tests. To reproduce the full assessment benchmark and test suite below, copy the four original CSVs from the submitted kit’s `data/` directory into a local `data/` directory here. Git ignores those inputs. The benchmark results from the submission are in [docs/results.md](docs/results.md).
+
 Built the runnable policy first to optimize revenue over the remaining 30 days.
 `policy.py` uses only supplied as-of history: recent delivery, shrunk revenue/click,
 maturity exposure, declining cold exploration, delivery limits and a 15% ceiling.

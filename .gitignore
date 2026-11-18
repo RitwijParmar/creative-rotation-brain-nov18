@@ -1,0 +1,7 @@
+/data/
+/.interview/
+/submission-*.tar.gz
+/.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
