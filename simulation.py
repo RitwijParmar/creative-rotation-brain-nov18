@@ -1,7 +1,7 @@
 """Stochastic delivery model and privileged myopic comparator, isolated from policy.
 
-All fitted truth is passed in from sim_config.json. Scenario overrides below
-are experimental interventions, not fitted ground-truth constants.
+All fitted truth and material scenario parameters are passed in from
+sim_config.json. The deployable policy never imports this module or config.
 """
 import hashlib
 import heapq
@@ -38,6 +38,7 @@ class Environment:
         if world not in WORLDS:
             raise ValueError("unknown stress world: " + world)
         self.config, self.seed, self.world = config, seed, world
+        self.scenario = {**config["scenario_defaults"], **config["scenarios"][world]}
         self.initial_final = initial_final
         self.initial_reported = {(r["day"], r["creative_id"]): r for r in initial_reported}
         self.rows, self.events = [], {}
@@ -49,23 +50,21 @@ class Environment:
             p = dict(source)
             sigma = config["cold_quality_sigma"] if p["cold"] else config["quality_sigma"]
             quality_rng = rng_for(seed, cid, "hidden-quality")
-            p["cvr"] = min(.3, p["cvr"] * quality_rng.lognormvariate(-sigma * sigma / 2, sigma))
-            p["ctr"] *= quality_rng.lognormvariate(-.05 ** 2 / 2, .05)
+            p["cvr"] = min(config["latent_model"]["maximum_cvr"], p["cvr"] * quality_rng.lognormvariate(-sigma * sigma / 2, sigma))
+            ctr_sigma = config["latent_model"]["ctr_sigma"]
+            p["ctr"] *= quality_rng.lognormvariate(-ctr_sigma ** 2 / 2, ctr_sigma)
             if p["cold"]:
-                p["aov"] *= quality_rng.lognormvariate(-.35 ** 2 / 2, .35)
-                if world == "poor_cold":
-                    p["cvr"] *= .15
-            if world == "tight_capacity":
-                p["capacity"] *= .45
+                aov_sigma = config["latent_model"]["cold_aov_sigma"]
+                p["aov"] *= quality_rng.lognormvariate(-aov_sigma ** 2 / 2, aov_sigma)
+                p["cvr"] *= self.scenario["cold_cvr_scale"]
+            p["capacity"] *= self.scenario["capacity_scale"]
             self.params[cid] = p
-        self.original_top = set(sorted(self.params, key=lambda cid: -(self.params[cid]["ctr"] * self.params[cid]["cvr"] * self.params[cid]["aov"] / self.params[cid]["cpm"]))[:10])
+        rank_change = self.scenario["rank_change"]
+        top_n = rank_change["top_n"] if rank_change else 0
+        self.original_top = set(sorted(self.params, key=lambda cid: -(self.params[cid]["ctr"] * self.params[cid]["cvr"] * self.params[cid]["aov"] / self.params[cid]["cpm"]))[:top_n])
 
     def maturity(self, age):
-        if self.world == "no_delay":
-            return 1.
-        curve = self.config["maturity_cdf"]
-        if self.world == "slow_reporting":
-            curve = [.10, .20, .35, .50, .65, .75, .85, .90, .95, .98, 1.]
+        curve = self.scenario.get("maturity_cdf", self.config["maturity_cdf"])
         return curve[min(max(int(age) - 1, 0), len(curve) - 1)]
 
     def expected(self, cid, budget, day):
@@ -77,14 +76,16 @@ class Environment:
             self.market[day] = rng_for(self.seed, day, "market").lognormvariate(-self.config["day_noise_sigma"] ** 2 / 2, self.config["day_noise_sigma"])
         shock = self.market[day]
         imps = 1000 * spend / (p["cpm"] * shock) / (1 + self.config["congestion"] * spend / 100)
-        fatigue = 0 if self.world == "no_fatigue" else 3 if self.world == "rapid_fatigue" else 1
+        fatigue = self.scenario["fatigue_multiplier"]
         clicks = imps * p["ctr"] * math.exp(-fatigue * self.cumulative[cid] / p["fatigue_scale"])
         cvr = p["cvr"] * self.config["weekday_cvr"][(day - 1) % 7]
-        if self.world == "rank_switch" and day >= 76:
-            cvr *= .2 if cid in self.original_top else 1.3
-        if self.world == "real_collapse" and day >= 70 and p["format"] == "story":
-            cvr *= .1
-        return spend, imps, clicks, min(.5, cvr)
+        rank_change = self.scenario["rank_change"]
+        collapse = self.scenario["performance_collapse"]
+        if rank_change and day >= rank_change["first_day"]:
+            cvr *= rank_change["top_scale"] if cid in self.original_top else rank_change["other_scale"]
+        if collapse and day >= collapse["first_day"] and p["format"] == collapse["format"]:
+            cvr *= collapse["cvr_scale"]
+        return spend, imps, clicks, min(self.config["latent_model"]["maximum_daily_cvr"], cvr)
 
     def advance(self, day, shares):
         if set(shares) - set(self.params):
@@ -109,7 +110,8 @@ class Environment:
             delays_rng = rng_for(self.seed, day, cid, "delays")
             events = []
             for _ in range(purchases):
-                value = values_rng.gammavariate(4., self.params[cid]["aov"] / 4.)
+                shape = self.config["latent_model"]["order_value_gamma_shape"]
+                value = values_rng.gammavariate(shape, self.params[cid]["aov"] / shape)
                 quantile = delays_rng.random()
                 age = 1
                 while self.maturity(age) < quantile:
@@ -131,13 +133,14 @@ class Environment:
                 continue
             reported = self.initial_reported[final["day"], final["creative_id"]]
             row = dict(final)
-            if self.world != "no_delay":
-                age0, age = 61 - final["day"], day - final["day"]
+            if self.maturity(1) < 1:
+                initial = self.config["initial_history"]
+                age0, age = initial["snapshot_morning"] - final["day"], day - final["day"]
                 for key in ("revenue", "purchases"):
                     if final[key] == reported[key]:
                         continue
-                    if age0 > 8:
-                        progress = min(1., max(0., (day - 61) / 3))
+                    if age0 > initial["older_revision_age_threshold"]:
+                        progress = min(1., max(0., (day - initial["snapshot_morning"]) / initial["older_revision_recovery_days"]))
                     else:
                         base = self.maturity(age0)
                         progress = min(1., max(0., (self.maturity(age) - base) / max(1e-9, 1 - base)))
@@ -151,10 +154,11 @@ class Environment:
             events = [(v, delay) for v, delay in self.events[final["day"], final["creative_id"]] if delay <= day - final["day"]]
             row["purchases"] = len(events)
             row["revenue"] = sum(v for v, _ in events)
-            if (self.world == "outage" and 70 <= final["day"] <= 74
-                    and day < 80 and self.params[final["creative_id"]]["format"] == "story"):
-                row["revenue"] *= .1
-                row["purchases"] = int(row["purchases"] * .1)
+            outage = self.scenario["reporting_outage"]
+            if (outage and outage["first_row_day"] <= final["day"] <= outage["last_row_day"]
+                    and day < outage["recovery_morning"] and self.params[final["creative_id"]]["format"] == outage["format"]):
+                row["revenue"] *= outage["revenue_scale"]
+                row["purchases"] = int(row["purchases"] * outage["purchase_scale"])
             output.append(row)
         return output
 

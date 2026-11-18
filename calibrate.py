@@ -14,6 +14,10 @@ def total(rows, field):
 
 
 def fit(end_day=60):
+    # The checked-in config is also the source of model/scenario assumptions.
+    # Fitting replaces estimated fields, never silently resets those choices.
+    settings = json.loads(Path("sim_config.json").read_text())
+    fit_settings = settings["calibration_settings"]
     rows = [r for r in read("daily_final") if r["day"] <= end_day]
     metadata = read("creatives")
     groups = defaultdict(list)
@@ -25,7 +29,7 @@ def fit(end_day=60):
     aov = total(rows, "revenue") / total(rows, "purchases")
     # These two response assumptions are intentionally not claimed identified
     # by the observational allocation log. Both are varied in stress worlds.
-    congestion = .10
+    congestion = settings["congestion"]
     fatigue_scales = []
     for rs in groups.values():
         rs = sorted(rs, key=lambda r: r["day"])
@@ -37,7 +41,7 @@ def fit(end_day=60):
         midpoint_distance = total(rs[7:-7], "impressions") + (total(first, "impressions") + total(last, "impressions")) / 2
         if a > b > 0 and midpoint_distance > 0:
             fatigue_scales.append(midpoint_distance / math.log(a / b))
-    fatigue_scale = max(250_000, min(5_000_000, statistics.median(fatigue_scales)))
+    fatigue_scale = max(fit_settings["minimum_fatigue_scale"], min(fit_settings["maximum_fatigue_scale"], statistics.median(fatigue_scales)))
     weekday = []
     for day in range(7):
         subset = [r for r in rows if (int(r["day"]) - 1) % 7 == day]
@@ -50,8 +54,9 @@ def fit(end_day=60):
         rs = sorted(groups[cid], key=lambda r: r["day"])
         recent = [r for r in rs if r["day"] > end_day - 14]
         conv = [r for r in rs if r["day"] > end_day - 21]
-        binders = [r for r in rs if r["budget"] >= 5 and r["spend"] < .9 * r["budget"]]
-        cap = statistics.median(r["spend"] for r in binders) * 1.1 if len(binders) >= 3 else 600.0
+        binders = [r for r in rs if r["budget"] >= 5 and r["spend"] < fit_settings["capacity_binding_ratio"] * r["budget"]]
+        cap = (statistics.median(r["spend"] for r in binders) * fit_settings["capacity_margin"]
+               if len(binders) >= fit_settings["capacity_minimum_binding_rows"] else fit_settings["unobserved_capacity"])
         # Invert the assumed congestion curve at observed spend, rather than
         # apply an extra congestion penalty on top of the measured CPM.
         base_cpm = statistics.median(
@@ -71,10 +76,9 @@ def fit(end_day=60):
             "binding_rows": len(binders), "format": creative["format"],
         }
     return {
+        **settings,
         "fit_end_day": end_day, "start_day": end_day + 1,
-        "daily_budget": 2000.0, "congestion": congestion,
-        "quality_sigma": .15, "cold_quality_sigma": .65, "day_noise_sigma": .10,
-        "maturity_cdf": [.4, .6, .75, .82, .88, .94, .98, 1.0],
+        "congestion": congestion,
         "weekday_cvr": weekday, "creatives": params,
         "assumptions": [
             "Final export is a retrospective calibration label; only as-of observations reach policies.",

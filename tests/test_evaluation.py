@@ -1,3 +1,4 @@
+import copy
 import json
 import math
 import unittest
@@ -96,6 +97,24 @@ class EvaluationTests(unittest.TestCase):
         rows = env.advance(61, shares)
         self.assertNotIn("CR008", {r["creative_id"] for r in rows})
         self.assertTrue(all(r["day"] < 62 for r in env.history(62)))
+
+    def test_unseen_final_revenue_cannot_change_day61_observations(self):
+        config = json.loads(Path("sim_config.json").read_text())
+        final, reported = read("daily_final"), read("daily_reported")
+        changed = copy.deepcopy(final)
+        for row in changed:
+            row["revenue"] *= 10
+        a = Environment(config, 1001, "calibrated", final, reported)
+        b = Environment(config, 1001, "calibrated", changed, reported)
+        self.assertEqual(a.history(61), b.history(61))
+
+    def test_scenario_config_changes_delivery_without_code_changes(self):
+        config = json.loads(Path("sim_config.json").read_text())
+        final, reported = read("daily_final"), read("daily_reported")
+        config["scenarios"]["calibrated"]["capacity_scale"] = .01
+        env = Environment(config, 1001, "calibrated", final, reported)
+        spend, _, _, _ = env.expected("CR001", 1000, 61)
+        self.assertAlmostEqual(spend, config["creatives"]["CR001"]["capacity"] * .01)
 
 
 if __name__ == "__main__":
