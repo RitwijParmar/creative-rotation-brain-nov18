@@ -136,7 +136,24 @@ class PolicyTests(unittest.TestCase):
         policy = Policy(CREATIVES, 2000, 7)
         shares = policy.allocate(61, observations + failed)
         self.assert_valid(shares)
-        self.assertAlmostEqual(shares["CR001"] * 2000, 1.0)
+        self.assertAlmostEqual(shares["CR001"] * 2000, 1.01)
+
+    def test_telemetry_floor_survives_external_normalization(self):
+        # This fixture reproduced sum(shares)=1.0000000000000002 with the old
+        # $1 floor: dividing by that sum dropped probes below strict delivery.
+        observations = history(50)
+        policy = Policy(CREATIVES, 2000, 0, use_exploration=False)
+        shares = policy.allocate(73, observations)
+        for normalize in (sum, math.fsum):
+            norm = normalize(shares.values())
+            for share in shares.values():
+                self.assertGreaterEqual(share / norm * 2000, 1.0)
+
+        failed = [row(day=d, budget=100, spend=0, impressions=0, clicks=0, purchases=0, revenue=0)
+                  for d in (69, 70, 71)]
+        shares = policy.allocate(73, observations + failed)
+        for normalize in (sum, math.fsum):
+            self.assertGreaterEqual(shares["CR001"] / normalize(shares.values()) * 2000, 1.0)
 
     def test_learning_reserve_tapers_to_zero_at_horizon(self):
         policy = Policy(CREATIVES, 2000, 7)

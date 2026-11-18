@@ -21,6 +21,9 @@ class Policy:
     """
 
     MATURITY = (.40, .60, .75, .82, .88, .94, .98)
+    # Harness normalization can turn exactly $1 into .9999999999999998.
+    # Keep a cent above the strict $1 delivery boundary.
+    TELEMETRY_DOLLARS = 1.01
     FIELDS = ("budget", "spend", "impressions", "clicks", "purchases", "revenue")
 
     def __init__(self, creatives, daily_budget, seed, *, use_maturity=True,
@@ -200,7 +203,7 @@ class Policy:
             scores[cid] = max(0.0, rpv * cpd)
             cap_dollars = None
             if self.use_capacity and len(binding[cid]) >= 3:
-                cap_dollars = max(1.0, statistics.median(binding[cid]) * 1.10)
+                cap_dollars = max(self.TELEMETRY_DOLLARS, statistics.median(binding[cid]) * 1.10)
             caps[cid] = min(self.max_share, cap_dollars / self.daily_budget) if cap_dollars else self.max_share
             uncertain = stat["lifetime_spend"] < 100 or stat["effective_clicks"] < 120
             if uncertain:
@@ -227,10 +230,11 @@ class Policy:
         if fallback:
             self._spread(alloc, caps, free, remainder)
         else:
-            # A $1 participation floor preserves telemetry. This fixed safety
+            # A $1.01 participation floor preserves telemetry after external
+            # normalization. This fixed safety
             # cost is separate from the learning reserve, which is zero on day90.
             for cid in free:
-                alloc[cid] = min(1.0 / self.daily_budget, caps[cid], remainder / max(1, len(free)))
+                alloc[cid] = min(self.TELEMETRY_DOLLARS / self.daily_budget, caps[cid], remainder / max(1, len(free)))
             remainder = max(0.0, 1.0 - math.fsum(alloc.values()))
             candidates = [cid for cid in low_exposure if cid in free]
             weights = {cid: max(0.0, 1 - stats[cid]["lifetime_spend"] / 100)

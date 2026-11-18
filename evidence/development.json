@@ -1,0 +1,1337 @@
+{
+  "bootstrap_draws": 500,
+  "interpretation": "Conditional paired Monte Carlo intervals under this calibrated simulator family. They exclude model misspecification, real-account causal lift, and superiority over an actual media buyer. B2 is a proxy. Raw seed-level outcomes are included.",
+  "python": "3.14.5",
+  "seed_count": 10,
+  "seed_start": 1,
+  "source_sha256": {
+    "baselines.py": "e154258c992d8cb96b5e8f351cfa4c5930bf8e4f82a4fe7b6d6ea74ffd8e0997",
+    "evaluate.py": "42abd128ad67027b11ed91dc91348f038edceb937dc5f7c6ff2df39d430cd491",
+    "policy.py": "cf6c0aefb93d6cbf205854f021e1aec4f372669d7cda9b27dcd7e68c4fe48623",
+    "sim_config.json": "bcc80b9869bb2a085c24ae73d323adba7274c77510e6912322eefdae261be163",
+    "simulation.py": "80a55ab1a52c3c3de21be6a8a72edc80c7022cf9a324df82678fe066fc38603e"
+  },
+  "worlds": {
+    "calibrated": {
+      "samples": {
+        "B1": [
+          {
+            "clicks": 67825,
+            "impressions": 4648993,
+            "max_decision_seconds": 5.250010872259736e-06,
+            "purchases": 1501,
+            "revenue": 88943.01004142102,
+            "run_seconds": 0.07118079101201147,
+            "seed": 1,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 67763,
+            "impressions": 4711424,
+            "max_decision_seconds": 2.9999937396496534e-06,
+            "purchases": 1578,
+            "revenue": 86847.97275496219,
+            "run_seconds": 0.07230549998348579,
+            "seed": 2,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 67507,
+            "impressions": 4663438,
+            "max_decision_seconds": 3.0410010367631912e-06,
+            "purchases": 1459,
+            "revenue": 76954.3294134483,
+            "run_seconds": 0.07298158400226384,
+            "seed": 3,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 65757,
+            "impressions": 4604743,
+            "max_decision_seconds": 2.9579969123005867e-06,
+            "purchases": 1369,
+            "revenue": 77897.67338169951,
+            "run_seconds": 0.07201183299184777,
+            "seed": 4,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 65585,
+            "impressions": 4499934,
+            "max_decision_seconds": 5.707988748326898e-06,
+            "purchases": 1372,
+            "revenue": 77908.5265160169,
+            "run_seconds": 0.07651216600788757,
+            "seed": 5,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 66447,
+            "impressions": 4611477,
+            "max_decision_seconds": 4.375004209578037e-06,
+            "purchases": 1528,
+            "revenue": 92650.97236925924,
+            "run_seconds": 0.07446541701210663,
+            "seed": 6,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 67363,
+            "impressions": 4683101,
+            "max_decision_seconds": 3.04199056699872e-06,
+            "purchases": 1346,
+            "revenue": 73042.81049762153,
+            "run_seconds": 0.07297170799574815,
+            "seed": 7,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 68355,
+            "impressions": 4750050,
+            "max_decision_seconds": 3.0410010367631912e-06,
+            "purchases": 1577,
+            "revenue": 90136.43135988666,
+            "run_seconds": 0.07288595798308961,
+            "seed": 8,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 69416,
+            "impressions": 4821567,
+            "max_decision_seconds": 2.9999937396496534e-06,
+            "purchases": 1406,
+            "revenue": 82946.8127848984,
+            "run_seconds": 0.07329687499441206,
+            "seed": 9,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 66558,
+            "impressions": 4576071,
+            "max_decision_seconds": 3.082997864112258e-06,
+            "purchases": 1316,
+            "revenue": 71202.71405562334,
+            "run_seconds": 0.0735234999738168,
+            "seed": 10,
+            "spend": 60000.0,
+            "utilization": 1.0
+          }
+        ],
+        "B2": [
+          {
+            "clicks": 57856,
+            "impressions": 3870182,
+            "max_decision_seconds": 0.0006983749917708337,
+            "purchases": 1762,
+            "revenue": 127869.64675791287,
+            "run_seconds": 0.08970254100859165,
+            "seed": 1,
+            "spend": 57464.084,
+            "utilization": 0.9577347333333334
+          },
+          {
+            "clicks": 57556,
+            "impressions": 3892384,
+            "max_decision_seconds": 0.0007082090014591813,
+            "purchases": 1725,
+            "revenue": 99524.12356912455,
+            "run_seconds": 0.08901537500787526,
+            "seed": 2,
+            "spend": 56788.8745,
+            "utilization": 0.9464812416666666
+          },
+          {
+            "clicks": 53094,
+            "impressions": 3762984,
+            "max_decision_seconds": 0.0007140420202631503,
+            "purchases": 1361,
+            "revenue": 78400.86849654077,
+            "run_seconds": 0.08942375000333413,
+            "seed": 3,
+            "spend": 55796.53,
+            "utilization": 0.9299421666666666
+          },
+          {
+            "clicks": 55967,
+            "impressions": 3741246,
+            "max_decision_seconds": 0.0007288749911822379,
+            "purchases": 1361,
+            "revenue": 91033.48324406716,
+            "run_seconds": 0.08902466599829495,
+            "seed": 4,
+            "spend": 55533.182,
+            "utilization": 0.9255530333333334
+          },
+          {
+            "clicks": 55591,
+            "impressions": 3721478,
+            "max_decision_seconds": 0.0007169170130509883,
+            "purchases": 1450,
+            "revenue": 85513.36878512838,
+            "run_seconds": 0.08885050000390038,
+            "seed": 5,
+            "spend": 56621.0835,
+            "utilization": 0.943684725
+          },
+          {
+            "clicks": 56510,
+            "impressions": 3815735,
+            "max_decision_seconds": 0.0007343330071307719,
+            "purchases": 1795,
+            "revenue": 129997.33458574576,
+            "run_seconds": 0.0919421250000596,
+            "seed": 6,
+            "spend": 58178.4525,
+            "utilization": 0.969640875
+          },
+          {
+            "clicks": 57901,
+            "impressions": 3902646,
+            "max_decision_seconds": 0.0007082500087562948,
+            "purchases": 1369,
+            "revenue": 77005.64132744791,
+            "run_seconds": 0.08913791700615548,
+            "seed": 7,
+            "spend": 57392.0765,
+            "utilization": 0.9565346083333334
+          },
+          {
+            "clicks": 58341,
+            "impressions": 3946280,
+            "max_decision_seconds": 0.0007030840206425637,
+            "purchases": 1477,
+            "revenue": 90497.700357693,
+            "run_seconds": 0.0895762080035638,
+            "seed": 8,
+            "spend": 57631.875,
+            "utilization": 0.96053125
+          },
+          {
+            "clicks": 57511,
+            "impressions": 3973516,
+            "max_decision_seconds": 0.0007084590033628047,
+            "purchases": 1335,
+            "revenue": 88342.4184459506,
+            "run_seconds": 0.08948095899540931,
+            "seed": 9,
+            "spend": 56884.054,
+            "utilization": 0.9480675666666666
+          },
+          {
+            "clicks": 53314,
+            "impressions": 3667561,
+            "max_decision_seconds": 0.0007041659846436232,
+            "purchases": 1413,
+            "revenue": 78631.77096865524,
+            "run_seconds": 0.08847016602521762,
+            "seed": 10,
+            "spend": 54344.2435,
+            "utilization": 0.9057373916666667
+          }
+        ],
+        "clairvoyant": [
+          {
+            "clicks": 51571,
+            "impressions": 3682943,
+            "max_decision_seconds": 0.00046637500054202974,
+            "purchases": 1999,
+            "revenue": 159690.99392973632,
+            "run_seconds": 0.07985800001188181,
+            "seed": 1,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 58499,
+            "impressions": 4199054,
+            "max_decision_seconds": 0.00046112501877360046,
+            "purchases": 2120,
+            "revenue": 128219.03443610486,
+            "run_seconds": 0.08205449997331016,
+            "seed": 2,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 58359,
+            "impressions": 4387127,
+            "max_decision_seconds": 0.0005140419816598296,
+            "purchases": 1625,
+            "revenue": 96893.06774006823,
+            "run_seconds": 0.08335708300000988,
+            "seed": 3,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 59274,
+            "impressions": 4140257,
+            "max_decision_seconds": 0.00046549999387934804,
+            "purchases": 1544,
+            "revenue": 113154.30848475125,
+            "run_seconds": 0.08008833302301355,
+            "seed": 4,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 60315,
+            "impressions": 4140380,
+            "max_decision_seconds": 0.0004550419980660081,
+            "purchases": 1730,
+            "revenue": 107371.18773171896,
+            "run_seconds": 0.08155037500546314,
+            "seed": 5,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 49459,
+            "impressions": 3667332,
+            "max_decision_seconds": 0.0004772079992108047,
+            "purchases": 1980,
+            "revenue": 161067.56426107237,
+            "run_seconds": 0.08208145899698138,
+            "seed": 6,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 61417,
+            "impressions": 4438761,
+            "max_decision_seconds": 0.00047683302545920014,
+            "purchases": 1687,
+            "revenue": 98083.91777569974,
+            "run_seconds": 0.08462895799311809,
+            "seed": 7,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 60024,
+            "impressions": 4200633,
+            "max_decision_seconds": 0.00044662499567493796,
+            "purchases": 1899,
+            "revenue": 126521.45206240907,
+            "run_seconds": 0.0821897920104675,
+            "seed": 8,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 59113,
+            "impressions": 4347395,
+            "max_decision_seconds": 0.00045733299339190125,
+            "purchases": 1548,
+            "revenue": 110049.25170949064,
+            "run_seconds": 0.08153979099006392,
+            "seed": 9,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 52715,
+            "impressions": 4036432,
+            "max_decision_seconds": 0.0010432499984744936,
+            "purchases": 1723,
+            "revenue": 101239.28945042696,
+            "run_seconds": 0.08074466697871685,
+            "seed": 10,
+            "spend": 60000.0,
+            "utilization": 1.0
+          }
+        ],
+        "clairvoyant_guarded": [
+          {
+            "clicks": 59453,
+            "impressions": 4082327,
+            "max_decision_seconds": 0.0004463339864742011,
+            "purchases": 2087,
+            "revenue": 156536.4461875642,
+            "run_seconds": 0.08137891697697341,
+            "seed": 1,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 61350,
+            "impressions": 4349879,
+            "max_decision_seconds": 0.0004956250195391476,
+            "purchases": 2143,
+            "revenue": 127841.12897530274,
+            "run_seconds": 0.08079150001867674,
+            "seed": 2,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 58465,
+            "impressions": 4392016,
+            "max_decision_seconds": 0.00045533402590081096,
+            "purchases": 1631,
+            "revenue": 97037.51106503642,
+            "run_seconds": 0.08133991700015031,
+            "seed": 3,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 62254,
+            "impressions": 4300196,
+            "max_decision_seconds": 0.000458249996881932,
+            "purchases": 1571,
+            "revenue": 112484.9445222558,
+            "run_seconds": 0.08213612498366274,
+            "seed": 4,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 60917,
+            "impressions": 4166984,
+            "max_decision_seconds": 0.00046333298087120056,
+            "purchases": 1741,
+            "revenue": 107985.72255335939,
+            "run_seconds": 0.0822077079792507,
+            "seed": 5,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 53986,
+            "impressions": 3926395,
+            "max_decision_seconds": 0.0026604589947964996,
+            "purchases": 1994,
+            "revenue": 155891.1766028813,
+            "run_seconds": 0.12004183302633464,
+            "seed": 6,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 61548,
+            "impressions": 4447091,
+            "max_decision_seconds": 0.0005380829970818013,
+            "purchases": 1686,
+            "revenue": 98047.48146879087,
+            "run_seconds": 0.08138329198118299,
+            "seed": 7,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 60235,
+            "impressions": 4216779,
+            "max_decision_seconds": 0.00045579098514281213,
+            "purchases": 1902,
+            "revenue": 126131.43759934652,
+            "run_seconds": 0.08320912497583777,
+            "seed": 8,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 59606,
+            "impressions": 4379983,
+            "max_decision_seconds": 0.00044337500003166497,
+            "purchases": 1561,
+            "revenue": 109525.36426509872,
+            "run_seconds": 0.08158716699108481,
+            "seed": 9,
+            "spend": 60000.0,
+            "utilization": 1.0
+          },
+          {
+            "clicks": 55958,
+            "impressions": 4218362,
+            "max_decision_seconds": 0.00047120798262767494,
+            "purchases": 1705,
+            "revenue": 100525.29618395747,
+            "run_seconds": 0.07981049999943934,
+            "seed": 10,
+            "spend": 60000.0,
+            "utilization": 1.0
+          }
+        ],
+        "mature_only": [
+          {
+            "clicks": 49963,
+            "impressions": 3633552,
+            "max_decision_seconds": 0.007140250003430992,
+            "purchases": 1834,
+            "revenue": 139162.25771515467,
+            "run_seconds": 0.23753641700022854,
+            "seed": 1,
+            "spend": 58392.391200000005,
+            "utilization": 0.9732065200000001
+          },
+          {
+            "clicks": 50923,
+            "impressions": 3658896,
+            "max_decision_seconds": 0.007032209017779678,
+            "purchases": 1800,
+            "revenue": 110195.14070364687,
+            "run_seconds": 0.23546866700053215,
+            "seed": 2,
+            "spend": 57597.84202649083,
+            "utilization": 0.9599640337748471
+          },
+          {
+            "clicks": 47899,
+            "impressions": 3654669,
+            "max_decision_seconds": 0.007181791996117681,
+            "purchases": 1394,
+            "revenue": 81042.81179790522,
+            "run_seconds": 0.24175366599229164,
+            "seed": 3,
+            "spend": 57812.30894482759,
+            "utilization": 0.9635384824137933
+          },
+          {
+            "clicks": 49485,
+            "impressions": 3574908,
+            "max_decision_seconds": 0.007071500003803521,
+            "purchases": 1292,
+            "revenue": 99239.9349414719,
+            "run_seconds": 0.23607495799660683,
+            "seed": 4,
+            "spend": 58398.595700000005,
+            "utilization": 0.9733099283333334
+          },
+          {
+            "clicks": 47306,
+            "impressions": 3501453,
+            "max_decision_seconds": 0.008089540991932154,
+            "purchases": 1404,
+            "revenue": 91688.0150945246,
+            "run_seconds": 0.23587591701652855,
+            "seed": 5,
+            "spend": 57461.50806160393,
+            "utilization": 0.9576918010267321
+          },
+          {
+            "clicks": 50868,
+            "impressions": 3622522,
+            "max_decision_seconds": 0.02248570800293237,
+            "purchases": 1801,
+            "revenue": 141708.81975713704,
+            "run_seconds": 0.2867699999769684,
+            "seed": 6,
+            "spend": 58786.5434,
+            "utilization": 0.9797757233333334
+          },
+          {
+            "clicks": 47239,
+            "impressions": 3627472,
+            "max_decision_seconds": 0.007175000006100163,
+            "purchases": 1343,
+            "revenue": 80904.98360778074,
+            "run_seconds": 0.23807866699644364,
+            "seed": 7,
+            "spend": 58240.179200000006,
+            "utilization": 0.9706696533333334
+          },
+          {
+            "clicks": 53055,
+            "impressions": 3729763,
+            "max_decision_seconds": 0.007361666997894645,
+            "purchases": 1705,
+            "revenue": 110053.46054741993,
+            "run_seconds": 0.24323062499752268,
+            "seed": 8,
+            "spend": 58615.270300000004,
+            "utilization": 0.9769211716666667
+          },
+          {
+            "clicks": 49794,
+            "impressions": 3687763,
+            "max_decision_seconds": 0.007078583003021777,
+            "purchases": 1316,
+            "revenue": 98194.5849180393,
+            "run_seconds": 0.24055241601308808,
+            "seed": 9,
+            "spend": 58224.777700000006,
+            "utilization": 0.9704129616666668
+          },
+          {
+            "clicks": 45412,
+            "impressions": 3593075,
+            "max_decision_seconds": 0.008176500006811693,
+            "purchases": 1333,
+            "revenue": 80486.92994202982,
+            "run_seconds": 0.23851529200328514,
+            "seed": 10,
+            "spend": 58259.785200000006,
+            "utilization": 0.9709964200000001
+          }
+        ],
+        "no_capacity": [
+          {
+            "clicks": 47051,
+            "impressions": 3365719,
+            "max_decision_seconds": 0.00723004198516719,
+            "purchases": 1787,
+            "revenue": 134721.0903264605,
+            "run_seconds": 0.23764087501331232,
+            "seed": 1,
+            "spend": 54492.058000000005,
+            "utilization": 0.9082009666666667
+          },
+          {
+            "clicks": 44199,
+            "impressions": 3337617,
+            "max_decision_seconds": 0.007280749996425584,
+            "purchases": 1565,
+            "revenue": 98385.05892503358,
+            "run_seconds": 0.23892191701452248,
+            "seed": 2,
+            "spend": 52615.448000000004,
+            "utilization": 0.8769241333333334
+          },
+          {
+            "clicks": 41202,
+            "impressions": 3324131,
+            "max_decision_seconds": 0.024705874995561317,
+            "purchases": 1317,
+            "revenue": 79117.45980755273,
+            "run_seconds": 0.3121558749990072,
+            "seed": 3,
+            "spend": 52463.046500000004,
+            "utilization": 0.8743841083333334
+          },
+          {
+            "clicks": 46217,
+            "impressions": 3357676,
+            "max_decision_seconds": 0.007225916982861236,
+            "purchases": 1245,
+            "revenue": 92945.2043462568,
+            "run_seconds": 0.2366312910162378,
+            "seed": 4,
+            "spend": 54668.664000000004,
+            "utilization": 0.9111444000000001
+          },
+          {
+            "clicks": 42890,
+            "impressions": 3297181,
+            "max_decision_seconds": 0.008577333006542176,
+            "purchases": 1388,
+            "revenue": 91351.16270791173,
+            "run_seconds": 0.2457718749938067,
+            "seed": 5,
+            "spend": 54939.83700000001,
+            "utilization": 0.9156639500000001
+          },
+          {
+            "clicks": 46615,
+            "impressions": 3417165,
+            "max_decision_seconds": 0.00845458300318569,
+            "purchases": 1790,
+            "revenue": 143070.141794403,
+            "run_seconds": 0.24965204199543223,
+            "seed": 6,
+            "spend": 55653.832500000004,
+            "utilization": 0.927563875
+          },
+          {
+            "clicks": 45387,
+            "impressions": 3443710,
+            "max_decision_seconds": 0.007078541006194428,
+            "purchases": 1375,
+            "revenue": 77417.22589028525,
+            "run_seconds": 0.23565200000302866,
+            "seed": 7,
+            "spend": 54641.861000000004,
+            "utilization": 0.9106976833333335
+          },
+          {
+            "clicks": 47291,
+            "impressions": 3499023,
+            "max_decision_seconds": 0.0071577089838683605,
+            "purchases": 1682,
+            "revenue": 104256.21247203209,
+            "run_seconds": 0.24484770899289288,
+            "seed": 8,
+            "spend": 54898.73957082711,
+            "utilization": 0.9149789928471185
+          },
+          {
+            "clicks": 43796,
+            "impressions": 3442823,
+            "max_decision_seconds": 0.007719250017544255,
+            "purchases": 1166,
+            "revenue": 91983.90245120609,
+            "run_seconds": 0.24393512497772463,
+            "seed": 9,
+            "spend": 54101.51477586207,
+            "utilization": 0.9016919129310346
+          },
+          {
+            "clicks": 37233,
+            "impressions": 3164480,
+            "max_decision_seconds": 0.008405374974245206,
+            "purchases": 1319,
+            "revenue": 82272.3014469517,
+            "run_seconds": 0.23891712501063012,
+            "seed": 10,
+            "spend": 50580.697260081826,
+            "utilization": 0.8430116210013637
+          }
+        ],
+        "no_exploration": [
+          {
+            "clicks": 52279,
+            "impressions": 3669337,
+            "max_decision_seconds": 0.007026792009128258,
+            "purchases": 1791,
+            "revenue": 126125.9510222476,
+            "run_seconds": 0.23911900000530295,
+            "seed": 1,
+            "spend": 58192.59395000001,
+            "utilization": 0.9698765658333335
+          },
+          {
+            "clicks": 51190,
+            "impressions": 3721163,
+            "max_decision_seconds": 0.008610833989223465,
+            "purchases": 1794,
+            "revenue": 113323.48387614274,
+            "run_seconds": 0.24066649997257628,
+            "seed": 2,
+            "spend": 57560.707800000004,
+            "utilization": 0.9593451300000001
+          },
+          {
+            "clicks": 42933,
+            "impressions": 3559073,
+            "max_decision_seconds": 0.0074182910029776394,
+            "purchases": 1383,
+            "revenue": 87043.49435926643,
+            "run_seconds": 0.2465091250196565,
+            "seed": 3,
+            "spend": 57179.4339,
+            "utilization": 0.952990565
+          },
+          {
+            "clicks": 49136,
+            "impressions": 3623337,
+            "max_decision_seconds": 0.007012582995230332,
+            "purchases": 1314,
+            "revenue": 96002.4202518646,
+            "run_seconds": 0.2370687079965137,
+            "seed": 4,
+            "spend": 57323.991550000006,
+            "utilization": 0.9553998591666668
+          },
+          {
+            "clicks": 47047,
+            "impressions": 3564272,
+            "max_decision_seconds": 0.007177457999205217,
+            "purchases": 1406,
+            "revenue": 90249.65795895513,
+            "run_seconds": 0.24175587500212714,
+            "seed": 5,
+            "spend": 58001.8432,
+            "utilization": 0.9666973866666667
+          },
+          {
+            "clicks": 48408,
+            "impressions": 3569897,
+            "max_decision_seconds": 0.008089750015642494,
+            "purchases": 1609,
+            "revenue": 129184.09472420893,
+            "run_seconds": 0.25916470799711533,
+            "seed": 6,
+            "spend": 57816.590350000006,
+            "utilization": 0.9636098391666668
+          },
+          {
+            "clicks": 47301,
+            "impressions": 3755427,
+            "max_decision_seconds": 0.0086239590018522,
+            "purchases": 1277,
+            "revenue": 72455.80460334713,
+            "run_seconds": 0.23906445800093934,
+            "seed": 7,
+            "spend": 57381.393050000006,
+            "utilization": 0.9563565508333335
+          },
+          {
+            "clicks": 50783,
+            "impressions": 3736362,
+            "max_decision_seconds": 0.007054665999021381,
+            "purchases": 1537,
+            "revenue": 97197.79527196026,
+            "run_seconds": 0.23758941699634306,
+            "seed": 8,
+            "spend": 57488.15765000001,
+            "utilization": 0.9581359608333335
+          },
+          {
+            "clicks": 46404,
+            "impressions": 3693362,
+            "max_decision_seconds": 0.007170416007284075,
+            "purchases": 1215,
+            "revenue": 93005.83651481284,
+            "run_seconds": 0.23792683400097303,
+            "seed": 9,
+            "spend": 57910.077450000004,
+            "utilization": 0.9651679575000001
+          },
+          {
+            "clicks": 43753,
+            "impressions": 3599225,
+            "max_decision_seconds": 0.007007417007116601,
+            "purchases": 1499,
+            "revenue": 87381.82114670958,
+            "run_seconds": 0.23684712499380112,
+            "seed": 10,
+            "spend": 57252.9357,
+            "utilization": 0.9542155950000001
+          }
+        ],
+        "no_maturity": [
+          {
+            "clicks": 51424,
+            "impressions": 3650337,
+            "max_decision_seconds": 0.0071964579983614385,
+            "purchases": 1829,
+            "revenue": 138138.65892337417,
+            "run_seconds": 0.2388751659891568,
+            "seed": 1,
+            "spend": 58363.877700000005,
+            "utilization": 0.9727312950000001
+          },
+          {
+            "clicks": 49056,
+            "impressions": 3669615,
+            "max_decision_seconds": 0.0071117079933173954,
+            "purchases": 1797,
+            "revenue": 113986.18459152925,
+            "run_seconds": 0.23728704097447917,
+            "seed": 2,
+            "spend": 58332.36980344828,
+            "utilization": 0.9722061633908047
+          },
+          {
+            "clicks": 45843,
+            "impressions": 3670906,
+            "max_decision_seconds": 0.007362834003288299,
+            "purchases": 1427,
+            "revenue": 86689.96732321296,
+            "run_seconds": 0.2430398750002496,
+            "seed": 3,
+            "spend": 57110.8429,
+            "utilization": 0.9518473816666667
+          },
+          {
+            "clicks": 50245,
+            "impressions": 3613356,
+            "max_decision_seconds": 0.007009250024566427,
+            "purchases": 1371,
+            "revenue": 94065.14625968636,
+            "run_seconds": 0.2343404580024071,
+            "seed": 4,
+            "spend": 57524.410500000005,
+            "utilization": 0.9587401750000001
+          },
+          {
+            "clicks": 46843,
+            "impressions": 3508681,
+            "max_decision_seconds": 0.006971541995881125,
+            "purchases": 1435,
+            "revenue": 91450.20201498305,
+            "run_seconds": 0.23618587499368005,
+            "seed": 5,
+            "spend": 57213.98015,
+            "utilization": 0.9535663358333334
+          },
+          {
+            "clicks": 48809,
+            "impressions": 3605877,
+            "max_decision_seconds": 0.017668709013378248,
+            "purchases": 1783,
+            "revenue": 144078.46143229373,
+            "run_seconds": 0.2847948329872452,
+            "seed": 6,
+            "spend": 58297.97460000001,
+            "utilization": 0.9716329100000002
+          },
+          {
+            "clicks": 47851,
+            "impressions": 3745393,
+            "max_decision_seconds": 0.007039791002171114,
+            "purchases": 1335,
+            "revenue": 73910.48688545171,
+            "run_seconds": 0.23836691697943024,
+            "seed": 7,
+            "spend": 57191.83150000001,
+            "utilization": 0.9531971916666668
+          },
+          {
+            "clicks": 50552,
+            "impressions": 3697570,
+            "max_decision_seconds": 0.007006542000453919,
+            "purchases": 1666,
+            "revenue": 111629.9405545661,
+            "run_seconds": 0.23552308400394395,
+            "seed": 8,
+            "spend": 58482.588200000006,
+            "utilization": 0.9747098033333335
+          },
+          {
+            "clicks": 47048,
+            "impressions": 3700682,
+            "max_decision_seconds": 0.00708333301008679,
+            "purchases": 1314,
+            "revenue": 96125.12961841509,
+            "run_seconds": 0.24043920802068897,
+            "seed": 9,
+            "spend": 57708.77625,
+            "utilization": 0.9618129375000001
+          },
+          {
+            "clicks": 44758,
+            "impressions": 3571351,
+            "max_decision_seconds": 0.007214417011709884,
+            "purchases": 1448,
+            "revenue": 87418.04904160788,
+            "run_seconds": 0.2389049170014914,
+            "seed": 10,
+            "spend": 57001.689941379314,
+            "utilization": 0.9500281656896552
+          }
+        ],
+        "no_recency": [
+          {
+            "clicks": 47057,
+            "impressions": 3628301,
+            "max_decision_seconds": 0.007218415994429961,
+            "purchases": 1807,
+            "revenue": 136505.7321541718,
+            "run_seconds": 0.24231679199147038,
+            "seed": 1,
+            "spend": 58396.2372,
+            "utilization": 0.9732706200000001
+          },
+          {
+            "clicks": 46131,
+            "impressions": 3680186,
+            "max_decision_seconds": 0.007172042009187862,
+            "purchases": 1667,
+            "revenue": 109210.33845075667,
+            "run_seconds": 0.24000787499244325,
+            "seed": 2,
+            "spend": 57481.9904,
+            "utilization": 0.9580331733333334
+          },
+          {
+            "clicks": 40726,
+            "impressions": 3631319,
+            "max_decision_seconds": 0.0088985420006793,
+            "purchases": 1250,
+            "revenue": 82345.56787968069,
+            "run_seconds": 0.2510536669869907,
+            "seed": 3,
+            "spend": 57039.154650000004,
+            "utilization": 0.9506525775000001
+          },
+          {
+            "clicks": 44329,
+            "impressions": 3662144,
+            "max_decision_seconds": 0.007302790996618569,
+            "purchases": 1262,
+            "revenue": 89090.64139664904,
+            "run_seconds": 0.23787954199360684,
+            "seed": 4,
+            "spend": 57343.418600000005,
+            "utilization": 0.9557236433333334
+          },
+          {
+            "clicks": 42280,
+            "impressions": 3493705,
+            "max_decision_seconds": 0.008153125003445894,
+            "purchases": 1377,
+            "revenue": 89324.56804326357,
+            "run_seconds": 0.2527946660120506,
+            "seed": 5,
+            "spend": 57693.623700000004,
+            "utilization": 0.961560395
+          },
+          {
+            "clicks": 45193,
+            "impressions": 3572165,
+            "max_decision_seconds": 0.035345459007658064,
+            "purchases": 1725,
+            "revenue": 144377.50984758028,
+            "run_seconds": 0.29948195797624066,
+            "seed": 6,
+            "spend": 58875.777700000006,
+            "utilization": 0.9812629616666668
+          },
+          {
+            "clicks": 44904,
+            "impressions": 3664088,
+            "max_decision_seconds": 0.007255042000906542,
+            "purchases": 1330,
+            "revenue": 82721.88742558644,
+            "run_seconds": 0.24146654098876752,
+            "seed": 7,
+            "spend": 57875.76095,
+            "utilization": 0.9645960158333334
+          },
+          {
+            "clicks": 44963,
+            "impressions": 3647282,
+            "max_decision_seconds": 0.008304458984639496,
+            "purchases": 1604,
+            "revenue": 105473.34947235275,
+            "run_seconds": 0.24587883401545696,
+            "seed": 8,
+            "spend": 58465.98848171431,
+            "utilization": 0.9744331413619052
+          },
+          {
+            "clicks": 44604,
+            "impressions": 3745585,
+            "max_decision_seconds": 0.0521920410101302,
+            "purchases": 1204,
+            "revenue": 91952.99289640522,
+            "run_seconds": 0.3096986660093535,
+            "seed": 9,
+            "spend": 57802.99070000001,
+            "utilization": 0.9633831783333335
+          },
+          {
+            "clicks": 40737,
+            "impressions": 3560233,
+            "max_decision_seconds": 0.007232167001347989,
+            "purchases": 1333,
+            "revenue": 84586.03137295682,
+            "run_seconds": 0.24215304097742774,
+            "seed": 10,
+            "spend": 57103.09880000001,
+            "utilization": 0.9517183133333335
+          }
+        ],
+        "ours": [
+          {
+            "clicks": 50250,
+            "impressions": 3611907,
+            "max_decision_seconds": 0.0071381659945473075,
+            "purchases": 1878,
+            "revenue": 141398.84658746026,
+            "run_seconds": 0.23721004201797768,
+            "seed": 1,
+            "spend": 58376.792700000005,
+            "utilization": 0.9729465450000001
+          },
+          {
+            "clicks": 49324,
+            "impressions": 3667913,
+            "max_decision_seconds": 0.007149582990678027,
+            "purchases": 1835,
+            "revenue": 113299.02065099849,
+            "run_seconds": 0.2465742080239579,
+            "seed": 2,
+            "spend": 57485.7309,
+            "utilization": 0.958095515
+          },
+          {
+            "clicks": 43645,
+            "impressions": 3621441,
+            "max_decision_seconds": 0.007104291988071054,
+            "purchases": 1389,
+            "revenue": 86961.64398130192,
+            "run_seconds": 0.23913525001262315,
+            "seed": 3,
+            "spend": 57277.98765,
+            "utilization": 0.9546331275000001
+          },
+          {
+            "clicks": 49178,
+            "impressions": 3590235,
+            "max_decision_seconds": 0.007190167001681402,
+            "purchases": 1357,
+            "revenue": 101513.99805668088,
+            "run_seconds": 0.2384105829987675,
+            "seed": 4,
+            "spend": 57449.9201,
+            "utilization": 0.9574986683333334
+          },
+          {
+            "clicks": 45890,
+            "impressions": 3513824,
+            "max_decision_seconds": 0.008638375002192333,
+            "purchases": 1461,
+            "revenue": 96419.34061863294,
+            "run_seconds": 0.2421961670042947,
+            "seed": 5,
+            "spend": 58563.391200000005,
+            "utilization": 0.9760565200000001
+          },
+          {
+            "clicks": 48343,
+            "impressions": 3602829,
+            "max_decision_seconds": 0.0074686250009108335,
+            "purchases": 1825,
+            "revenue": 146357.2323005051,
+            "run_seconds": 0.24202529099420644,
+            "seed": 6,
+            "spend": 58667.9852,
+            "utilization": 0.9777997533333334
+          },
+          {
+            "clicks": 45966,
+            "impressions": 3632459,
+            "max_decision_seconds": 0.007235124998260289,
+            "purchases": 1370,
+            "revenue": 79077.32862887766,
+            "run_seconds": 0.2393107499810867,
+            "seed": 7,
+            "spend": 57222.615300000005,
+            "utilization": 0.9537102550000001
+          },
+          {
+            "clicks": 50711,
+            "impressions": 3718088,
+            "max_decision_seconds": 0.007210208015749231,
+            "purchases": 1750,
+            "revenue": 113163.12817827685,
+            "run_seconds": 0.2382811249990482,
+            "seed": 8,
+            "spend": 58517.391200000005,
+            "utilization": 0.9752898533333334
+          },
+          {
+            "clicks": 46648,
+            "impressions": 3665636,
+            "max_decision_seconds": 0.008275915984995663,
+            "purchases": 1234,
+            "revenue": 95889.2148670712,
+            "run_seconds": 0.23882633302127942,
+            "seed": 9,
+            "spend": 57795.67955000001,
+            "utilization": 0.9632613258333335
+          },
+          {
+            "clicks": 44290,
+            "impressions": 3577792,
+            "max_decision_seconds": 0.0070722920063417405,
+            "purchases": 1479,
+            "revenue": 87095.00091358103,
+            "run_seconds": 0.23796845899778418,
+            "seed": 10,
+            "spend": 57111.3372,
+            "utilization": 0.95185562
+          }
+        ]
+      },
+      "summary": {
+        "ablations_minus_ours": {
+          "mature_only": {
+            "ci95": [
+              -4438.353225538038,
+              -1121.780620466043
+            ],
+            "mean_difference": -2849.781575827622,
+            "relative_lift": -0.02685496957953304,
+            "seed_win_fraction": 0.2
+          },
+          "no_capacity": {
+            "ci95": [
+              -9156.567531079032,
+              -4445.029612086595
+            ],
+            "mean_difference": -6565.499461529289,
+            "relative_lift": -0.06187010604930454,
+            "seed_win_fraction": 0.0
+          },
+          "no_exploration": {
+            "ci95": [
+              -11014.48712867522,
+              -3088.6738756863288
+            ],
+            "mean_difference": -6920.439505387108,
+            "relative_lift": -0.06521489014125437,
+            "seed_win_fraction": 0.3
+          },
+          "no_maturity": {
+            "ci95": [
+              -3939.052722137404,
+              -647.7535429770014
+            ],
+            "mean_difference": -2368.2528138266034,
+            "relative_lift": -0.022317274352328775,
+            "seed_win_fraction": 0.3
+          },
+          "no_recency": {
+            "ci95": [
+              -6779.038089138617,
+              -1986.646187319804
+            ],
+            "mean_difference": -4558.613584398305,
+            "relative_lift": -0.042958179732883295,
+            "seed_win_fraction": 0.1
+          }
+        },
+        "normalized_gap": {
+          "ci95": [
+            0.5184556799703983,
+            0.7078110846195567
+          ],
+          "denominator_stable": true,
+          "estimate": 0.6322812467088706,
+          "meaning": "Gap to privileged $5-step myopic comparator, not fraction of horizon-optimal lift; ratios can exceed one.",
+          "oracle_minus_uniform": {
+            "ci95": [
+              29977.86368289526,
+              49598.988673921376
+            ],
+            "mean_difference": 38375.88144066413,
+            "relative_lift": 0.46883831609136006,
+            "seed_win_fraction": 1.0
+          }
+        },
+        "ours_minus_B1": {
+          "ci95": [
+            16155.95414417639,
+            34859.55934828536
+          ],
+          "mean_difference": 24264.350160854927,
+          "relative_lift": 0.2964376750031328,
+          "seed_win_fraction": 1.0
+        },
+        "ours_minus_B2": {
+          "ci95": [
+            8214.51007294631,
+            14963.224175692681
+          ],
+          "mean_difference": 11435.839824512008,
+          "relative_lift": 0.1207820264779067,
+          "seed_win_fraction": 1.0
+        },
+        "policies": {
+          "B1": {
+            "max_decision_seconds": 5.707988748326898e-06,
+            "mean_revenue": 81853.1253174837,
+            "mean_spend": 60000.0,
+            "mean_utilization": 1.0,
+            "revenue_sd": 7512.022562728685,
+            "utilization_p10_p90": [
+              1.0,
+              1.0
+            ]
+          },
+          "B2": {
+            "max_decision_seconds": 0.0007343330071307719,
+            "mean_revenue": 94681.63565382663,
+            "mean_spend": 56663.44555,
+            "mean_utilization": 0.9443907591666667,
+            "revenue_sd": 19328.30910327107,
+            "utilization_p10_p90": [
+              0.9235714691666668,
+              0.9614422125
+            ]
+          },
+          "clairvoyant": {
+            "max_decision_seconds": 0.0010432499984744936,
+            "mean_revenue": 120229.00675814784,
+            "mean_spend": 60000.0,
+            "mean_utilization": 1.0,
+            "revenue_sd": 23671.488425721993,
+            "utilization_p10_p90": [
+              1.0,
+              1.0
+            ]
+          },
+          "clairvoyant_guarded": {
+            "max_decision_seconds": 0.0026604589947964996,
+            "mean_revenue": 119200.65094235934,
+            "mean_spend": 60000.0,
+            "mean_utilization": 1.0,
+            "revenue_sd": 22147.90351575762,
+            "utilization_p10_p90": [
+              1.0,
+              1.0
+            ]
+          },
+          "mature_only": {
+            "max_decision_seconds": 0.02248570800293237,
+            "mean_revenue": 103267.693902511,
+            "mean_spend": 58178.92017329224,
+            "mean_utilization": 0.9696486695548706,
+            "revenue_sd": 22482.6443127394,
+            "utilization_p10_p90": [
+              0.9597368105000356,
+              0.9772066268333334
+            ]
+          },
+          "no_capacity": {
+            "max_decision_seconds": 0.024705874995561317,
+            "mean_revenue": 99551.97601680935,
+            "mean_spend": 53905.569860677104,
+            "mean_utilization": 0.8984261643446184,
+            "revenue_sd": 22431.305424775248,
+            "utilization_p10_p90": [
+              0.8712468596001364,
+              0.9168539425000002
+            ]
+          },
+          "no_exploration": {
+            "max_decision_seconds": 0.0086239590018522,
+            "mean_revenue": 99197.03597295152,
+            "mean_spend": 57610.77246000001,
+            "mean_utilization": 0.9601795410000001,
+            "revenue_sd": 18132.037563983562,
+            "utilization_p10_p90": [
+              0.9540930920000001,
+              0.9670153045833334
+            ]
+          },
+          "no_maturity": {
+            "max_decision_seconds": 0.017668709013378248,
+            "mean_revenue": 103749.22266451202,
+            "mean_spend": 57722.83415448276,
+            "mean_utilization": 0.9620472359080461,
+            "revenue_sd": 22918.288541080867,
+            "utilization_p10_p90": [
+              0.9516654600689656,
+              0.9729291458333335
+            ]
+          },
+          "no_recency": {
+            "max_decision_seconds": 0.0521920410101302,
+            "mean_revenue": 101558.86189394032,
+            "mean_spend": 57807.804118171436,
+            "mean_utilization": 0.963463401969524,
+            "revenue_sd": 22455.02937366564,
+            "utilization_p10_p90": [
+              0.9516117397500001,
+              0.9751161233923814
+            ]
+          },
+          "ours": {
+            "max_decision_seconds": 0.008638375002192333,
+            "mean_revenue": 106117.47547833863,
+            "mean_spend": 57846.88310000001,
+            "mean_utilization": 0.9641147183333334,
+            "revenue_sd": 22718.230783258725,
+            "utilization_p10_p90": [
+              0.9535247915,
+              0.9762308433333333
+            ]
+          }
+        }
+      }
+    }
+  }
+}

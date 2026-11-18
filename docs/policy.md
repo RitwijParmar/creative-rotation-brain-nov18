@@ -17,14 +17,16 @@ The constants are assumptions screened from one snapshot pair, not ground truth.
 
 An early 12% reserve targets creatives with <$100 lifetime spend or <120
 weighted maturity-adjusted clicks, weighted toward least exposed. It declines
-linearly to zero on day 90. A $1 participation floor remains for telemetry;
-this costs up to $50/day even at the horizon. Remaining allocation is greedy
+linearly to zero on day 90. A $1.01 participation floor remains for telemetry;
+this costs up to $50.50/day even at the horizon. The extra cent keeps probes
+above the strict $1 delivery threshold after external floating-point share
+normalization. Remaining allocation is greedy
 by estimated revenue per delivered dollar, capped at 15% per creative. Ties use
 seed/day/ID hashes; retries do not consume RNG state.
 
 Only three or more materially binding rows in the preceding fortnight suggest
 a delivery limit: 1.1 times median delivered spend. A single high spend is never
-treated as capacity. Repeated complete non-delivery is limited to a $1 probe.
+treated as capacity. Repeated complete non-delivery is limited to a $1.01 probe.
 If inferred limits cannot absorb the budget they relax,
 with a diagnostic, while the hard concentration bound remains. These limits
 can still be wrong when delivery varies with calendar or allocation.
