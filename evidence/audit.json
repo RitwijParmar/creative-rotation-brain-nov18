@@ -1,0 +1,577 @@
+{
+  "cold_creatives": [
+    "CR008",
+    "CR009",
+    "CR014",
+    "CR015",
+    "CR019",
+    "CR022",
+    "CR027",
+    "CR032",
+    "CR043",
+    "CR045"
+  ],
+  "creatives": 50,
+  "delivery": {
+    "ids": {
+      "CR010": 5,
+      "CR030": 36,
+      "CR035": 7,
+      "CR046": 1,
+      "CR047": 8
+    },
+    "max_budget": 441.0,
+    "max_spend": 377.34,
+    "underdelivered_rows": 57,
+    "utilization": 0.9722086118482566
+  },
+  "fatigue": {
+    "count": 40,
+    "creatives_with_lower_ctr": 40,
+    "median_last7_first7_ctr": 0.7940599118493618,
+    "rows": [
+      {
+        "creative_id": "CR001",
+        "first7_roas": 0.0,
+        "last7_first7_ctr": 0.8036270016409212,
+        "last7_roas": 0.0
+      },
+      {
+        "creative_id": "CR002",
+        "first7_roas": 2.1721024156061874,
+        "last7_first7_ctr": 0.83300018205282,
+        "last7_roas": 1.4837131453585681
+      },
+      {
+        "creative_id": "CR003",
+        "first7_roas": 2.450397602235753,
+        "last7_first7_ctr": 0.5979484813665021,
+        "last7_roas": 1.5939933259176864
+      },
+      {
+        "creative_id": "CR004",
+        "first7_roas": 2.055844208975985,
+        "last7_first7_ctr": 0.7696245976477505,
+        "last7_roas": 1.4701209756645242
+      },
+      {
+        "creative_id": "CR005",
+        "first7_roas": 1.9154657029503506,
+        "last7_first7_ctr": 0.7758800528365674,
+        "last7_roas": 1.6167419371086078
+      },
+      {
+        "creative_id": "CR006",
+        "first7_roas": 1.3631395926477894,
+        "last7_first7_ctr": 0.8761871596808914,
+        "last7_roas": 0.46847599164926934
+      },
+      {
+        "creative_id": "CR007",
+        "first7_roas": 1.083832792517656,
+        "last7_first7_ctr": 0.90542065561021,
+        "last7_roas": 0.8958321631185756
+      },
+      {
+        "creative_id": "CR010",
+        "first7_roas": 4.337351458056445,
+        "last7_first7_ctr": 0.7042461328002695,
+        "last7_roas": 1.8147086768627212
+      },
+      {
+        "creative_id": "CR011",
+        "first7_roas": 1.5391975747240774,
+        "last7_first7_ctr": 0.7331745618580009,
+        "last7_roas": 1.3981619320628438
+      },
+      {
+        "creative_id": "CR012",
+        "first7_roas": 2.043206929477561,
+        "last7_first7_ctr": 0.6679784983685366,
+        "last7_roas": 0.0
+      },
+      {
+        "creative_id": "CR013",
+        "first7_roas": 0.995653935398328,
+        "last7_first7_ctr": 0.8072813612979817,
+        "last7_roas": 0.805154132721988
+      },
+      {
+        "creative_id": "CR016",
+        "first7_roas": 1.015395120739959,
+        "last7_first7_ctr": 0.7957462596210135,
+        "last7_roas": 1.7683415899976413
+      },
+      {
+        "creative_id": "CR017",
+        "first7_roas": 1.2122043571310979,
+        "last7_first7_ctr": 0.9047629497955392,
+        "last7_roas": 1.4580712063601797
+      },
+      {
+        "creative_id": "CR018",
+        "first7_roas": 0.8530370212083979,
+        "last7_first7_ctr": 0.7050662349387374,
+        "last7_roas": 0.5677083333333331
+      },
+      {
+        "creative_id": "CR020",
+        "first7_roas": 0.7132580104157472,
+        "last7_first7_ctr": 0.8527969761316536,
+        "last7_roas": 0.0
+      },
+      {
+        "creative_id": "CR021",
+        "first7_roas": 2.7821454416678213,
+        "last7_first7_ctr": 0.7191683629708925,
+        "last7_roas": 0.0
+      },
+      {
+        "creative_id": "CR023",
+        "first7_roas": 2.0143534922827464,
+        "last7_first7_ctr": 0.7236668954246054,
+        "last7_roas": 0.7146198614999264
+      },
+      {
+        "creative_id": "CR024",
+        "first7_roas": 2.6486475633653503,
+        "last7_first7_ctr": 0.7753549136590072,
+        "last7_roas": 0.6697113628059918
+      },
+      {
+        "creative_id": "CR025",
+        "first7_roas": 1.3778687507753382,
+        "last7_first7_ctr": 0.718185841140689,
+        "last7_roas": 1.253786017422381
+      },
+      {
+        "creative_id": "CR026",
+        "first7_roas": 0.611751982696467,
+        "last7_first7_ctr": 0.947513587749828,
+        "last7_roas": 1.71836186639812
+      },
+      {
+        "creative_id": "CR028",
+        "first7_roas": 2.553695182912974,
+        "last7_first7_ctr": 0.7966824157124781,
+        "last7_roas": 0.9807188318981653
+      },
+      {
+        "creative_id": "CR029",
+        "first7_roas": 1.7795585792263269,
+        "last7_first7_ctr": 0.8795724877881916,
+        "last7_roas": 0.0
+      },
+      {
+        "creative_id": "CR030",
+        "first7_roas": 0.5715334900117508,
+        "last7_first7_ctr": 0.84938296488351,
+        "last7_roas": 2.5336873468210874
+      },
+      {
+        "creative_id": "CR031",
+        "first7_roas": 1.0185684756332551,
+        "last7_first7_ctr": 0.9931978378172942,
+        "last7_roas": 1.2507494945269473
+      },
+      {
+        "creative_id": "CR033",
+        "first7_roas": 2.583927250987241,
+        "last7_first7_ctr": 0.7910802138813652,
+        "last7_roas": 0.6989068115960054
+      },
+      {
+        "creative_id": "CR034",
+        "first7_roas": 1.407153566074106,
+        "last7_first7_ctr": 0.94742766136092,
+        "last7_roas": 0.957366556177849
+      },
+      {
+        "creative_id": "CR035",
+        "first7_roas": 4.829898779801549,
+        "last7_first7_ctr": 0.6654912861239797,
+        "last7_roas": 0.7068308248383361
+      },
+      {
+        "creative_id": "CR036",
+        "first7_roas": 0.3359834875009557,
+        "last7_first7_ctr": 0.9060857648379246,
+        "last7_roas": 0.9061023622047245
+      },
+      {
+        "creative_id": "CR037",
+        "first7_roas": 0.9917830381471386,
+        "last7_first7_ctr": 0.7066421927762889,
+        "last7_roas": 0.7839926883405145
+      },
+      {
+        "creative_id": "CR038",
+        "first7_roas": 0.9625311311286504,
+        "last7_first7_ctr": 0.8895898584562429,
+        "last7_roas": 0.0
+      },
+      {
+        "creative_id": "CR039",
+        "first7_roas": 1.2734384701353532,
+        "last7_first7_ctr": 0.7578672266210584,
+        "last7_roas": 2.0394061642730352
+      },
+      {
+        "creative_id": "CR040",
+        "first7_roas": 1.0796455117209836,
+        "last7_first7_ctr": 0.9879871033397879,
+        "last7_roas": 1.3863517452724416
+      },
+      {
+        "creative_id": "CR041",
+        "first7_roas": 1.0576915595783032,
+        "last7_first7_ctr": 0.8336446088104952,
+        "last7_roas": 0.9752106129563279
+      },
+      {
+        "creative_id": "CR042",
+        "first7_roas": 1.2476183730566277,
+        "last7_first7_ctr": 0.79237356407771,
+        "last7_roas": 0.8657972928359193
+      },
+      {
+        "creative_id": "CR044",
+        "first7_roas": 1.910668380462725,
+        "last7_first7_ctr": 0.880984163567179,
+        "last7_roas": 1.7189616252821671
+      },
+      {
+        "creative_id": "CR046",
+        "first7_roas": 1.5635953785112418,
+        "last7_first7_ctr": 0.594003038546197,
+        "last7_roas": 1.6564653467407826
+      },
+      {
+        "creative_id": "CR047",
+        "first7_roas": 2.204995910784423,
+        "last7_first7_ctr": 0.739036503099076,
+        "last7_roas": 1.299349690390445
+      },
+      {
+        "creative_id": "CR048",
+        "first7_roas": 1.8948850743479542,
+        "last7_first7_ctr": 0.7612960680341935,
+        "last7_roas": 0.9411817755492226
+      },
+      {
+        "creative_id": "CR049",
+        "first7_roas": 1.9645566404123262,
+        "last7_first7_ctr": 0.6053315676765507,
+        "last7_roas": 0.5818247212564441
+      },
+      {
+        "creative_id": "CR050",
+        "first7_roas": 0.0,
+        "last7_first7_ctr": 0.9815505839795052,
+        "last7_roas": 0.9870860927152316
+      }
+    ]
+  },
+  "metadata_screen": {
+    "format": {
+      "global_mae": 0.3710416836290268,
+      "loo_log_roas_mae": 0.32606364527563036,
+      "relative_improvement": 0.12122098496719347
+    },
+    "hook_type": {
+      "global_mae": 0.3710416836290268,
+      "loo_log_roas_mae": 0.3569101787990726,
+      "relative_improvement": 0.038086030366558665
+    },
+    "primary_text": {
+      "global_mae": 0.3710416836290268,
+      "loo_log_roas_mae": 0.3781262949874649,
+      "relative_improvement": -0.019093842204320755
+    }
+  },
+  "revised_rows": {
+    "budget": 0,
+    "clicks": 0,
+    "impressions": 0,
+    "purchases": 75,
+    "revenue": 167,
+    "spend": 0
+  },
+  "revision_by_day": [
+    {
+      "day": 47,
+      "morning61_age": 14,
+      "purchase_completeness": 0.48333333333333334,
+      "revenue_completeness": 0.48269679178897834,
+      "revised_ids": [
+        "CR002",
+        "CR003",
+        "CR010",
+        "CR021",
+        "CR033",
+        "CR047",
+        "CR049"
+      ]
+    },
+    {
+      "day": 48,
+      "morning61_age": 13,
+      "purchase_completeness": 0.5072463768115942,
+      "revenue_completeness": 0.5158686512545873,
+      "revised_ids": [
+        "CR002",
+        "CR003",
+        "CR010",
+        "CR013",
+        "CR021",
+        "CR033",
+        "CR047",
+        "CR049"
+      ]
+    },
+    {
+      "day": 49,
+      "morning61_age": 12,
+      "purchase_completeness": 0.5106382978723404,
+      "revenue_completeness": 0.508532313912295,
+      "revised_ids": [
+        "CR002",
+        "CR003",
+        "CR010",
+        "CR013",
+        "CR033",
+        "CR047"
+      ]
+    },
+    {
+      "day": 54,
+      "morning61_age": 7,
+      "purchase_completeness": 0.9807692307692307,
+      "revenue_completeness": 0.9766797467762104,
+      "revised_ids": [
+        "CR002",
+        "CR003",
+        "CR004",
+        "CR005",
+        "CR007",
+        "CR011",
+        "CR013",
+        "CR016",
+        "CR018",
+        "CR023",
+        "CR025",
+        "CR030",
+        "CR031",
+        "CR033",
+        "CR034",
+        "CR035",
+        "CR039",
+        "CR040",
+        "CR042",
+        "CR046",
+        "CR048"
+      ]
+    },
+    {
+      "day": 55,
+      "morning61_age": 6,
+      "purchase_completeness": 0.9574468085106383,
+      "revenue_completeness": 0.9354995369894025,
+      "revised_ids": [
+        "CR002",
+        "CR004",
+        "CR005",
+        "CR006",
+        "CR007",
+        "CR010",
+        "CR011",
+        "CR013",
+        "CR016",
+        "CR023",
+        "CR024",
+        "CR025",
+        "CR028",
+        "CR033",
+        "CR034",
+        "CR037",
+        "CR039",
+        "CR040",
+        "CR042",
+        "CR046",
+        "CR047",
+        "CR048"
+      ]
+    },
+    {
+      "day": 56,
+      "morning61_age": 5,
+      "purchase_completeness": 0.8913043478260869,
+      "revenue_completeness": 0.881914843786594,
+      "revised_ids": [
+        "CR002",
+        "CR003",
+        "CR005",
+        "CR007",
+        "CR010",
+        "CR011",
+        "CR013",
+        "CR016",
+        "CR018",
+        "CR023",
+        "CR025",
+        "CR030",
+        "CR033",
+        "CR037",
+        "CR046",
+        "CR047",
+        "CR048",
+        "CR050"
+      ]
+    },
+    {
+      "day": 57,
+      "morning61_age": 4,
+      "purchase_completeness": 0.8125,
+      "revenue_completeness": 0.8166854500794682,
+      "revised_ids": [
+        "CR002",
+        "CR003",
+        "CR004",
+        "CR005",
+        "CR007",
+        "CR010",
+        "CR011",
+        "CR013",
+        "CR016",
+        "CR023",
+        "CR025",
+        "CR030",
+        "CR031",
+        "CR036",
+        "CR037",
+        "CR039",
+        "CR040",
+        "CR046",
+        "CR048",
+        "CR050"
+      ]
+    },
+    {
+      "day": 58,
+      "morning61_age": 3,
+      "purchase_completeness": 0.7948717948717948,
+      "revenue_completeness": 0.7448476412143618,
+      "revised_ids": [
+        "CR003",
+        "CR004",
+        "CR005",
+        "CR010",
+        "CR013",
+        "CR016",
+        "CR018",
+        "CR023",
+        "CR025",
+        "CR030",
+        "CR031",
+        "CR037",
+        "CR039",
+        "CR044",
+        "CR046",
+        "CR047",
+        "CR048",
+        "CR049",
+        "CR050"
+      ]
+    },
+    {
+      "day": 59,
+      "morning61_age": 2,
+      "purchase_completeness": 0.6078431372549019,
+      "revenue_completeness": 0.5898416556457093,
+      "revised_ids": [
+        "CR002",
+        "CR003",
+        "CR005",
+        "CR007",
+        "CR010",
+        "CR011",
+        "CR013",
+        "CR016",
+        "CR017",
+        "CR023",
+        "CR025",
+        "CR026",
+        "CR030",
+        "CR033",
+        "CR036",
+        "CR037",
+        "CR039",
+        "CR040",
+        "CR041",
+        "CR042",
+        "CR044",
+        "CR046",
+        "CR047",
+        "CR048",
+        "CR050"
+      ]
+    },
+    {
+      "day": 60,
+      "morning61_age": 1,
+      "purchase_completeness": 0.4230769230769231,
+      "revenue_completeness": 0.3724148917838993,
+      "revised_ids": [
+        "CR002",
+        "CR003",
+        "CR004",
+        "CR005",
+        "CR010",
+        "CR011",
+        "CR013",
+        "CR016",
+        "CR017",
+        "CR025",
+        "CR026",
+        "CR030",
+        "CR031",
+        "CR037",
+        "CR039",
+        "CR040",
+        "CR042",
+        "CR044",
+        "CR046",
+        "CR048",
+        "CR050"
+      ]
+    }
+  ],
+  "rows": 1784,
+  "totals": {
+    "budget": {
+      "final": 119986.08999999998,
+      "reported": 119986.08999999998
+    },
+    "clicks": {
+      "final": 138807.0,
+      "reported": 138807.0
+    },
+    "impressions": {
+      "final": 9225243.0,
+      "reported": 9225243.0
+    },
+    "purchases": {
+      "final": 3434.0,
+      "reported": 3274.0
+    },
+    "revenue": {
+      "final": 205057.6800000001,
+      "reported": 195631.86000000022
+    },
+    "spend": {
+      "final": 116651.50999999997,
+      "reported": 116651.50999999997
+    }
+  },
+  "unique_keys": 1784
+}
